@@ -42,7 +42,7 @@ O objetivo do projeto é criar um formulário funcional e acessível, seguindo b
 1. Clone este repositório:
 
    ```bash
-   git clone https://github.com/joaopaulo-io/pesquisa-culturama.git
+   git clone https://github.com/joaopaulo-fs/pesquisa-culturama.git
    ```
 2. Abra o arquivo `index.html` no navegador.
 3. Teste o formulário e navegue usando teclado ou leitor de tela para conferir a acessibilidade.
